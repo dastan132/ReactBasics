@@ -1,0 +1,15 @@
+{
+  "name": "secondstep",
+  "version": "1.0.0",
+  "description": "creating",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "Anshul",
+    "react"
+  ],
+  "author": "Anshul Rawat",
+  "license": "ISC"
+}
